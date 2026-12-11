@@ -3,6 +3,7 @@
 Admin-only Information Management System. Separate from the public website (which hosts the Student and Teacher logins).
 Mock data only (`src/data/mockData.js`); nothing is saved after a reload.
 
+
     npm install
     npm run dev      # http://localhost:5173
     npm run build
