@@ -7,7 +7,7 @@ export default function Login({ onLogin }) {
 
   const submit = (e) => {
     e.preventDefault();
-    if (admin.trim().toLowerCase() === "Superadmin" && pw === "admin@123") onLogin({ name: "Administrator" });
+    if (admin.trim().toLowerCase() === "superadmin" && pw === "admin@123") onLogin({ name: "Administrator" });
     else setErr("Invalid admin ID or password.");
   };
 
